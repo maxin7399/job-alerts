@@ -2002,12 +2002,12 @@
   "ct:EDF7DC0F59C74A3661373E686DCF3405": 1796004024161,
   "li:4494512037": 1796010327061,
   "li:4495696621": 1796021118148,
-  "li:4495901559": 1796021118148
+  "li:4495901559": 1796023823006
  },
  "telegramOffset": 926234789,
  "linkedinDisabled": false,
  "linkedinPausedUntil": 0,
- "linkedinCursor": 3953,
+ "linkedinCursor": 3954,
  "coldStartDone": true,
  "failures": {
   "computrabajo": 0,
