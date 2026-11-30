@@ -1999,12 +1999,13 @@
   "li:4409337964": 1796002217005,
   "li:4409362031": 1796000423273,
   "li:4409347826": 1796002217005,
-  "ct:EDF7DC0F59C74A3661373E686DCF3405": 1796004024161
+  "ct:EDF7DC0F59C74A3661373E686DCF3405": 1796004024161,
+  "li:4494512037": 1796008514607
  },
  "telegramOffset": 926234789,
  "linkedinDisabled": false,
  "linkedinPausedUntil": 0,
- "linkedinCursor": 3935,
+ "linkedinCursor": 3936,
  "coldStartDone": true,
  "failures": {
   "computrabajo": 0,
