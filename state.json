@@ -2055,13 +2055,14 @@
   "li:4478292845": 1796122825157,
   "li:4496511513": 1796125518095,
   "li:4481248194": 1796125518095,
-  "li:4444391955": 1796125518095,
-  "li:4480222010": 1796125518095
+  "li:4444391955": 1796126420628,
+  "li:4480222010": 1796125518095,
+  "li:4445782425": 1796126420628
  },
  "telegramOffset": 926234789,
  "linkedinDisabled": false,
  "linkedinPausedUntil": 0,
- "linkedinCursor": 4068,
+ "linkedinCursor": 4069,
  "coldStartDone": true,
  "failures": {
   "computrabajo": 0,
