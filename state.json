@@ -20,7 +20,6 @@
   "li:4490757715": 1795802419384,
   "li:4475029125": 1795782625743,
   "li:4490439073": 1794918638867,
-  "li:4481806769": 1794913568885,
   "li:4491156365": 1794921324063,
   "li:4491149811": 1794921324063,
   "ct:B8C2A3D0A153AD2061373E686DCF3405": 1794918638867,
@@ -2061,7 +2060,7 @@
  "telegramOffset": 926234789,
  "linkedinDisabled": false,
  "linkedinPausedUntil": 0,
- "linkedinCursor": 4065,
+ "linkedinCursor": 4066,
  "coldStartDone": true,
  "failures": {
   "computrabajo": 0,
