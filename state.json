@@ -2072,12 +2072,14 @@
   "li:4496902166": 1796177718711,
   "ct:0F8004132C420BFA61373E686DCF3405": 1796176820285,
   "li:4496697467": 1796181320989,
-  "ct:6ADF1310A9CD83E061373E686DCF3405": 1796179515394
+  "ct:6ADF1310A9CD83E061373E686DCF3405": 1796179515394,
+  "li:4495138238": 1796186718432,
+  "li:4495127735": 1796186718432
  },
  "telegramOffset": 926234789,
  "linkedinDisabled": false,
  "linkedinPausedUntil": 0,
- "linkedinCursor": 4134,
+ "linkedinCursor": 4135,
  "coldStartDone": true,
  "failures": {
   "computrabajo": 0,
