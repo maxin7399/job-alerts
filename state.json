@@ -823,7 +823,7 @@
  "linkedinCursor": 4170,
  "coldStartDone": true,
  "failures": {
-  "computrabajo": 1,
+  "computrabajo": 0,
   "linkedin": 0
  }
 }
